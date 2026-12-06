@@ -1,0 +1,98 @@
+# The Downgrade Tool
+## Restricted Redistribution License (RRL)
+
+**Copyright © 2026 Howdowehere. All rights reserved.**
+
+This license governs the use, distribution, and modification of The Downgrade Tool (hereinafter referred to as "the Software").
+
+By downloading, installing, using, or redistributing the Software, you agree to the following terms.
+
+### 1. Copyright and Ownership
+
+The Software, including its original source code, implementation, design, documentation, and other original components, remains the intellectual property of its respective copyright holder, Howdowehere.
+
+No ownership rights are transferred to users, distributors, or other third parties through the use or distribution of the Software.
+
+### 2. Permitted Use
+
+You are granted a non-exclusive, worldwide, royalty-free, revocable license to:
+
+- Download and install the Software.
+- Use the Software for personal or commercial purposes.
+- Share and redistribute the original, unmodified Software.
+- Host copies of the original, unmodified Software on other platforms.
+- Share links to official or authorized distribution sources.
+
+All permitted redistribution must preserve the original Software and its accompanying copyright notices and license documentation.
+
+### 3. Restrictions on Modification
+
+Modification of the Software is strictly prohibited without prior written permission from the copyright holder.
+
+This restriction includes, but is not limited to:
+
+- Modifying, altering, or rewriting any portion of the source code. (when i give the source code)
+- Modifying executable files, libraries, or other distributed components.
+- Removing, replacing, or altering copyright notices, branding, or attribution.
+- Creating and distributing modified builds or derivative versions.
+- Incorporating portions of the Software into another project or product without authorization.
+
+Permission to modify the Software must be explicitly granted in writing by the copyright holder.
+
+### 4. Redistribution Requirements
+
+Redistribution is permitted provided that:
+
+- The Software is distributed in its original, unmodified form.
+- All original copyright notices and license documentation remain intact.
+- The original author and copyright holder are properly credited.
+- The Software is not presented as an independently developed product.
+- No additional restrictions are imposed that conflict with this license.
+
+Redistributors may not charge for access to the Software or sell copies of it without prior written authorization.
+
+### 5. Derivative Works and Separate Versions
+
+Any derivative work incorporating, adapting, or modifying protected portions of the Software requires prior written authorization.
+
+Creating a separate version, alternative build, or independently distributed edition does not exempt it from these requirements.
+
+Permission to develop a separate version does not automatically grant permission to distribute it.
+
+### 6. Third-Party Components
+
+The Software may include or depend on third-party libraries, tools, and other components.
+
+Such components remain subject to their respective licenses and copyright holders' terms.
+
+This license does not claim ownership over third-party intellectual property or override the permissions granted by third-party licenses.
+
+### 7. Termination
+
+Any violation of this license automatically terminates the permissions granted to the violating party, subject to applicable law.
+
+Upon termination, the violating party must cease activities that are no longer authorized under this license.
+
+### 8. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+The copyright holder shall not be liable for damages arising from the use or inability to use the Software, to the maximum extent permitted by applicable law.
+
+### 9. License Amendments
+
+The copyright holder reserves the right to publish updated versions of this license.
+
+Unless explicitly stated otherwise, a new license version does not retroactively alter the terms applicable to previously authorized distributions.
+
+### 10. Contact and Permissions
+
+Requests for modification rights, derivative development, commercial redistribution, or other special permissions must be submitted to the copyright holder.
+
+**Copyright Holder:** Howdowehere  
+**Project:** The Downgrade Tool  
+**License:** Restricted Redistribution License (RRL)
+
+---
+
+**END OF LICENSE**
